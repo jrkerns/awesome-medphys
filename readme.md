@@ -12,6 +12,7 @@ project. They generally do one set of things well.
 
 * [ApertureComplexity](https://github.com/victorgabr/ApertureComplexity) - ![Static Badge](https://img.shields.io/badge/Python-stuff?style=flat&logo=python&color=lime) It is a Python 3.x port of the Eclipse ESAPI plug-in script. As such, it aims to contain the complete functionality of the aperture complexity analysis.
 * [BeamSchemeV1](https://github.com/alanphys/BeamSchemeV1) - (Pascal) BeamScheme is an analysis tool for 2D datasets. It will assist you in extracting 1D profiles from 2D datasets and can calculate over 90 different parameters. The parameter modules can be used separately.
+* [CBCT_Imaging_Analysis](https://github.com/thanhtaiphys/CBCT_Imaging_Analysis) - ![Static Badge](https://img.shields.io/badge/Python-stuff?style=flat&logo=python&color=lime) Python toolkit for stratified Normal Tissue Complication Probability (NTCP) and Excess Absolute Risk (EAR) modeling of daily MV-CBCT imaging dose in radiotherapy (companion code to *JACMP* 2025, DOI: `10.1002/acm2.70414`; Zenodo DOI: `10.5281/zenodo.25294539`).
 * [CIL](https://github.com/TomographicImaging/CIL) - ![Static Badge](https://img.shields.io/badge/Python-stuff?style=flat&logo=python&color=lime) Computational Imaging Library (CIL) is a Python library for tomographic imaging with particular emphasis on reconstruction of challenging datasets.
 * [ClinicalTemplateReader](https://github.com/WUSTL-ClinicalDev/ClinicalTemplateReader) - ![Static Badge](https://img.shields.io/badge/C%23-stuff?style=flat&logo=c%23&color=blue) A public API to interpret Eclipse plan templates, objective templates, and clinical protocols and utilize the interpretation in the generation of automated plans.
 * [conehead](https://github.com/samuelpeet/conehead) - (**Undocumented**) A collapsed-cone convolution radiotherapy dose calculation algorithm.
@@ -105,6 +106,7 @@ project. They generally do one set of things well.
 Repos, books, or links to a teaching resource
 
 * [Innolitics](https://dicom.innolitics.com/ciods) - Super useful DICOM tag browser; also contains a file parser.
+* [Interactive Medical Physics Simulation Labs](https://thanhtaiduong.com/innovation/) - 15 browser-based interactive 3D/2D WebGL and Canvas labs covering Beyond TG-43 `egs_brachy` HDR brachytherapy, `177Lu-PSMA` multiscale dosimetry, 3D VMAT delivery, LINAC exploded anatomy, Farmer ionization chamber (TG-51), and Poisson-LQ radiobiology. No installation required; synthetic phantoms only for research and education (not a medical device).
 * [LinacSimPy](https://github.com/dezanche/LinacSimPy) - Interactive model of a medical linac for educational purposes.
 * [RadMachine API Examples](https://github.com/Radformation/radmachine-api-examples) - Examples on how to use and call the RadMachine API.
 * [Varian Code Samples](https://github.com/VarianAPIs/Varian-Code-Samples) - Here you will find code samples for ESAPI and other Varian APIs and web services.
